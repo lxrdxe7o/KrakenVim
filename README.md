@@ -92,7 +92,7 @@
 
 ### Dashboard
 
-![Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](assets/screenshots/home.png)
 _Snacks dashboard with cycling image/ASCII art headers and quick actions_
 
 **Features:**
@@ -103,25 +103,53 @@ _Snacks dashboard with cycling image/ASCII art headers and quick actions_
 - **Persistent State**: Remembers your last selected image/header across sessions
 - **Custom Headers**: Convert your own images to ASCII art with included script
 
-### Code Editing
+### Editor and Tools
 
-![Coding](assets/screenshots/coding.png)
-_LSP in action with inlay hints, auto-completion, and diagnostics_
-
-### Debugging
-
-![Debug](assets/screenshots/debug.png)
-_DAP UI showing Python debugging with breakpoints and variable inspection_
-
-### Theme Picker
-
-![Themes](assets/screenshots/themes.png)
-_fzf-lua colorscheme picker with live preview and persistent selection_
-
-### File Explorer
-
-![Explorer](assets/screenshots/explorer.png)
-_Neo-tree file explorer with Git integration and file icons_
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/ss-1.png" alt="Code editing">
+      <br>
+      <sub><b>Code Editing</b><br>LSP, diagnostics, and a split editor layout</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/file-exp.png" alt="File explorer">
+      <br>
+      <sub><b>File Explorer</b><br>Neo-tree with Git status and file icons</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/finder.png" alt="Fuzzy finder">
+      <br>
+      <sub><b>Fuzzy Finder</b><br>fzf-lua file browser and preview</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/colorscheme.png" alt="Colorscheme picker">
+      <br>
+      <sub><b>Colorscheme Picker</b><br>Live theme selection with persistent state</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/lazy.png" alt="Lazy plugin manager">
+      <br>
+      <sub><b>Lazy.nvim</b><br>Plugin status, updates, and profiling</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/mason.png" alt="Mason package manager">
+      <br>
+      <sub><b>Mason</b><br>LSP, DAP, formatter, and linter management</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/screenshots/Pasted%20image.png" alt="Keybindings reference">
+      <br>
+      <sub><b>Keybindings Reference</b><br>Leader mappings organized by buffer, finder, Git, and LSP workflows</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
