@@ -2,17 +2,21 @@ return {
 	-- Wakatime tracking
 	{ "wakatime/vim-wakatime", lazy = false },
 
-	-- Discord Presence
+	-- Discord Rich Presence (cord.nvim — actively maintained replacement for presence.nvim)
 	{
-		"andweeb/presence.nvim",
+		"vyfor/cord.nvim",
 		event = "VeryLazy",
 		opts = {
-			auto_update = true,
-			neovim_image_text = "KRAKENVIM",
-			main_image = "neovim",
-			log_level = nil,
-			debounce_timeout = 10,
-			enable_line_number = false,
+			-- Equivalent of presence.nvim's neovim_image_text / main_image
+			details = "Editing in KRAKENVIM",
+			display = {
+				-- Theme controls the icon set; default uses Nerd Font icons
+				theme = "default",
+			},
+			client = {
+				-- Status text shown on the rich presence card
+				status = "KRAKENVIM",
+			},
 		},
 	},
 
